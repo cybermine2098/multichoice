@@ -1,0 +1,17 @@
+{
+    "manifest_version": 2,
+    "name": "MyAcademicApproach Request Logger",
+    "version": "1.0",
+    "description": "Logs POST bodies sent to update-student-record on myacademicapproach.com",
+    "permissions": [
+        "webRequest",
+        "webRequestBlocking",
+        "https://myacademicapproach.com/*"
+    ],
+    "background": {
+        "scripts": [
+            "background.js"
+        ],
+        "persistent": true
+    }
+}
